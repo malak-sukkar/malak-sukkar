@@ -12,7 +12,7 @@ I'm a junior front-end developer with an MSc in Advanced Computer Science from t
 
 ## Selected projects
 
-### SkillBridge · [Live site](https://bootcamp-connect-staging.onrender.com) · Team project
+### [SkillBridge](https://github.com/Tabalamari/Bootcamp-Group-Project) · [Live site](https://bootcamp-connect-staging.onrender.com) · Team project
 
 A bootcamp group project: a community platform for software and business development learners to discover potential collaborators and start conversations.
 
