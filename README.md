@@ -40,4 +40,3 @@ I built the Django application, including its user-facing pages and functionalit
 
 - [Email](mailto:malaksukkar302@gmail.com)
 - [LinkedIn](https://linkedin.com/in/malak-sukkar-dev)
-- [GitHub](https://github.com/malak-sukkar)
