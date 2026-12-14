@@ -12,6 +12,12 @@ I'm a junior front-end developer with an MSc in Advanced Computer Science from t
 
 ## Selected projects
 
+### [Sukkar Chocolate](https://github.com/malak-sukkar/Sukkar-Chocolate) · [Live site](https://malak-sukkar.github.io/Sukkar-Chocolate/) · Individual project
+
+A responsive website for Sukkar handmade chocolate, built with React, JavaScript, Vite, and React Router, with Supabase providing the backend.
+
+I built the site and its customer order flow, customer order status, private reference photo handling, and admin dashboard with authentication.
+
 ### [SkillBridge](https://github.com/Tabalamari/Bootcamp-Group-Project) · [Live site](https://bootcamp-connect-staging.onrender.com) · Team project
 
 A bootcamp group project: a community platform for software and business development learners to discover potential collaborators and start conversations.
